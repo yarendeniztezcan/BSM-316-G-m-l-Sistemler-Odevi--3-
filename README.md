@@ -1,1 +1,1 @@
-# BSM-316-G-m-l-Sistemler-Odevi--3-
+# BSM-316-GomuluSistemler-Odevi-3-
